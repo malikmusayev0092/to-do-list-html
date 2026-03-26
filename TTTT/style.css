@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Fjalla+One&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Slab:wght@100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+      font-family: "Josefin Sans", sans-serif;
+
+}
+.container{
+    width: 100%;
+    height: 900px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.List{
+    width: 650px;
+    height: 400px;
+         background-color: rgb(90, 90, 255);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 40px;
+}
+.List h2{
+    color: #fff;
+
+}
+.List ul {
+    color: white;
+    font-size: 25px;
+    margin: 3px;
+    overflow: auto;
+}
+#addBtn {
+    width: 140px;
+    height: 50px;
+    border-radius: 30px;
+    border: 2px solid rgb(46, 46, 255);
+    background-color: rgb(46, 46, 255);
+    color: white;
+    transition: .2s;
+    margin: 10px;
+}
+#taskInput{
+    width: 200px;
+    height: 50px;
+    border-radius: 30px;
+    border: 1px solid rgb(46, 46, 255);
+    outline: none;
+}
+#taskInput::placeholder{
+    
+    color: black;
+}
+#addBtn:hover{
+    border-radius: 25px;
+    width: 170px;
+    height: 53px;
+    border: 2px solid rgb(9, 9, 150);
+    cursor: pointer;
+}
+.tasks button{
+     width: 50px;
+    height: 35px;
+    border-radius: 30px;
+    border: 2px solid rgb(95, 49, 137);
+    background-color: blueviolet;
+    color: white;
+    transition: .2s;
+    margin: 10px;
+}
